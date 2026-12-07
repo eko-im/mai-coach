@@ -231,7 +231,7 @@ O sistema implementa um modelo de consentimento dinâmico que evolui com seu uso
 
 ```bash
 # Clone o repositório
-git clone https://github.com/ekson73/mai-coach.git
+git clone https://github.com/eko-im/mai-coach.git
 
 # Entre no diretório
 cd mai-coach
@@ -277,4 +277,4 @@ O `mai-coach` está em constante evolução, seguindo princípios de desenvolvim
 
 ---
 
-**mai-coach** | Seu companheiro no crescimento infinito | [Documentação](https://github.com/ekson73/mai-coach/docs)
+**mai-coach** | Seu companheiro no crescimento infinito | [Documentação](https://github.com/eko-im/mai-coach/docs)
